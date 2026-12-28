@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live funnel numbers</title>
+<meta name="claude:search" content="Live anonymous counts for Eight34.">
+<meta name="description" content="Live anonymous counts for Eight34.">
+<meta name="robots" content="noindex"><link rel="canonical" href="https://imsameerkhan12.github.io/eight34/stats.html">
+<meta property="og:title" content="Live funnel numbers"><meta property="og:description" content="Live anonymous counts for Eight34."><meta property="og:type" content="website"><meta property="og:url" content="https://imsameerkhan12.github.io/eight34/stats.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23ffc61a'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='900' font-size='13' text-anchor='middle' fill='%2311302f'%3E8.34%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?my759ekv">
+
+</head>
+<body>
+<nav aria-label="Main"><div class="in"><a class="logo" href="index.html"><b>8.34</b>Eight34</a><a href="index.html#check">Check</a><a href="challenge.html">Challenge</a><a href="lessons.html">Lessons</a><a href="pack.html">Practice pack</a></div></nav>
+<main>
+<section class="band"><div class="in"><h1>Live funnel numbers</h1><p>Anonymous counts from the site. Sales, refunds and revenue come from the checkout account, not from here. Open <a href="index.html?owner=1">this link</a> once on your own phone and computer so your visits are not counted.</p><ul class="topics" id="nums" style="display:block"></ul><h2>Stop rule</h2><ul id="rule"></ul></div></section>
+</main>
+<footer><div class="in"><p>Eight34 is an independent study aid. It is not connected with or approved by WPI, ABC, any state program or any employer. It gives no contact hours and does not predict a pass. It sets practice problems only, so never use it to run a plant.</p><p><a href="about.html">About and privacy</a><a href="lessons.html">All lessons</a></p></div></footer>
+<script src="config.js?my759ekv"></script>
+<script src="engine.js?my759ekv"></script>
+<script src="app.js?my759ekv"></script>
+<script>(function(){var c=(window.E34_CONFIG||{}).counter,u=document.getElementById('nums'),r=document.getElementById('rule'),v={};
+var K=[['visitors','Visitors'],['check_started','Started the check'],['check_done','Finished the check'],['day1_started','Started day 1'],['challenge_done','Finished all seven days'],['workbook_clicks','Clicked the free workbook'],['leads','Email sign-ups on the site'],['pack_views','Looked at the pack'],['pack_clicks','Clicked to buy'],['shared','Copied a set for a coworker'],['want_water','Asked for a water edition'],['from_search','From search'],['from_ai','From AI assistants'],['from_social','From social sites'],['from_official','From official sites'],['from_direct','Direct'],['worry_math','Worry: the math'],['worry_process','Worry: process'],['worry_equipment','Worry: equipment'],['worry_lab','Worry: lab'],['worry_time','Worry: time']];
+function li(p,a,b){var l=document.createElement('li'),x=document.createElement('span'),y=document.createElement('b');x.textContent=a;y.textContent=b;l.append(x,y);p.append(l);return y}
+if(!c){li(u,'Counting is not switched on yet','');return}
+Promise.all(K.map(function(k){var y=li(u,k[1],'…');return fetch(c.replace('/hit/','/get/')+k[0]).then(function(q){return q.ok?q.json():{value:0}}).then(function(j){v[k[0]]=j.value||0;y.textContent=v[k[0]]},function(){y.textContent='no reading'})})).then(function(){
+var pct=v.visitors?Math.round(v.check_done/v.visitors*100):0;[['Visitors: '+(v.visitors||0)+' of the 300 needed by day 60'],['Finished checks: '+(v.check_done||0)+' ('+pct+'% of visitors, 20% needed at 300 visitors)'],['At 100 finished checks with no sale, stop the paid offer'],['By day 90: at least 5 sales to strangers, or stop']].forEach(function(t){var l=document.createElement('li');l.textContent=t[0];r.append(l)})})})()</script></body>
+</html>

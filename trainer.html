@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Open your practice pack</title><link rel="stylesheet" href="style.css"></head><body>
+<main class="band"><div class="in"><h1>Open your practice pack</h1><p>Type the access code from your purchase page. This device will remember it.</p><form class="ans" id="f"><input id="code" autocomplete="off" autocapitalize="characters" aria-label="Access code" style="width:16em"><button>Open</button></form><p id="m" role="status"></p><p><a href="pack.html">I do not have a code</a></p></div></main>
+<script>(function(){var f=document.getElementById('f'),i=document.getElementById('code'),m=document.getElementById('m');
+function b(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})}
+async function open(raw,quiet){var c=raw.toUpperCase().replace(/[^A-Z0-9]/g,'').replace(/(.{4})(?=.)/g,'$1-');if(!c)return;m.textContent='Opening…';
+try{var j=await(await fetch('trainer.dat.json')).json(),k=await crypto.subtle.importKey('raw',new TextEncoder().encode(c),'PBKDF2',false,['deriveKey']),
+q=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b(j.s),iterations:250000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['decrypt']),
+t=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b(j.i)},q,b(j.d)));try{localStorage.setItem('eight34code',c)}catch(e){}document.open();document.write(t);document.close()}
+catch(e){m.textContent=quiet?'':'That code did not open the pack. Check it against your purchase page.'}}
+f.onsubmit=function(e){e.preventDefault();open(i.value)};var h=location.hash.slice(1),s='';try{s=localStorage.getItem('eight34code')||''}catch(e){}if(h||s){i.value=h||s;open(h||s,!h)}})()</script></body></html>

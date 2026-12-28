@@ -1,0 +1,20 @@
+# Eight34
+
+> Free wastewater operator exam math practice. Problems have new numbers every time and name the slip behind a wrong answer. Independent; not connected with WPI, ABC or any state.
+
+- [12-problem math check](https://imsameerkhan12.github.io/eight34/): free, no sign-up
+- [7-day challenge](https://imsameerkhan12.github.io/eight34/challenge.html): one lesson and six problems a day
+
+## Questions answered
+- [How do you use the pounds formula in wastewater, and why 8.34?](https://imsameerkhan12.github.io/eight34/pounds-formula-8-34.html): Multiply flow in MGD by concentration in mg/L by 8.34. The answer is pounds per day. The 8.34 is what one gallon of water weighs in pounds.
+- [How do you convert gpm to MGD for the operator exam?](https://imsameerkhan12.github.io/eight34/gpm-to-mgd.html): Multiply gpm by 1,440 and divide by 1,000,000. Going back, 1 MGD is about 694 gpm.
+- [How do you calculate detention time for a circular clarifier in hours?](https://imsameerkhan12.github.io/eight34/detention-time-circular-clarifier.html): Find the volume in gallons (0.785 × diameter × diameter × depth × 7.48), divide by the flow in gallons per day, then multiply by 24.
+- [How do you calculate the F/M ratio from BOD, flow and MLVSS?](https://imsameerkhan12.github.io/eight34/fm-ratio.html): Divide pounds of BOD fed per day by pounds of MLVSS in the aeration tank. Each side is a pounds formula: MGD × mg/L × 8.34 on top, tank MG × mg/L × 8.34 below.
+- [How do you calculate SVI from a 30-minute settling test?](https://imsameerkhan12.github.io/eight34/sludge-volume-index.html): Multiply the settled volume in mL/L by 1,000 and divide by the MLSS in mg/L. The answer is in mL per gram.
+- [MCRT: which solids does the question want you to count?](https://imsameerkhan12.github.io/eight34/mcrt-sludge-age.html): MCRT is pounds of solids in the system divided by pounds leaving per day, both wasted and in the effluent. Whether “the system” includes the clarifiers depends on the question, so read it twice.
+- [Why is volatile solids reduction not a simple percent removal?](https://imsameerkhan12.github.io/eight34/volatile-solids-reduction.html): Because digestion shrinks the total solids too. Use (in − out) ÷ (in − in × out) × 100, with both percentages as decimals.
+- [How do you calculate the weir overflow rate for a round clarifier?](https://imsameerkhan12.github.io/eight34/weir-overflow-rate.html): Divide the flow in gallons per day by the length of the weir in feet. For a weir around the full edge, the length is 3.14 × diameter.
+- [How do you calculate the surface overflow rate from flow and diameter?](https://imsameerkhan12.github.io/eight34/surface-overflow-rate.html): Divide the flow in gallons per day by the surface area in square feet. For a round tank the area is 0.785 × diameter × diameter.
+- [How do you work out BOD removal in percent and in pounds per day?](https://imsameerkhan12.github.io/eight34/bod-removal.html): Percent: (in − out) ÷ in × 100. Pounds per day: flow in MGD × (in − out) × 8.34.
+- [How do you convert feet of water to psi, and does the tank diameter matter?](https://imsameerkhan12.github.io/eight34/feet-of-water-to-psi.html): Multiply the feet by 0.433, or divide by 2.31. The diameter does not matter. Pressure depends only on depth.
+- [How many math questions are on the Class I wastewater exam?](https://imsameerkhan12.github.io/eight34/class-1-exam-math-questions.html): On the standard WPI Class I exam, 10 of the 100 scored questions are calculations. Nine are in treatment process and one is in lab analysis.
