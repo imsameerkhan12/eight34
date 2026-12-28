@@ -1,5 +1,8 @@
 name: Daily numbers
 on:
+  push:                      # new or changed pages: tell search engines straight away
+    branches: [main]
+    paths: ['sitemap.xml', '.github/**']
   schedule:
     - cron: '43 5 * * *'
   workflow_dispatch:
